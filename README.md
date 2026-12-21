@@ -1,5 +1,5 @@
 
-![alt text](https://github.com/SLATechnologies/Shiva-Deeksha-Privacy-Policy/blob/main/Sri-Varalakshmi-Vratham-Features.png?raw=true)
+![alt text](https://github.com/SLATechnologies/Sri-Varalakshmi-Vratham-Privacy-Policy/blob/main/Sri-Varalakshmi-Vratham-Features.png?raw=true)
 # 
 
 # Sri-Varalakshmi-Vratham-Privacy-Policy
