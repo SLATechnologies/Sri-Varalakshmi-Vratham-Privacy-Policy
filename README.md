@@ -1,6 +1,8 @@
+![alt text](https://github.com/SLATechnologies/Sri-Bhavani-Deeksha-Privacy-Policy/blob/main/Sri-Varalakshmi-Vratham-Features.png?raw=true)
+
 # Sri-Varalakshmi-Vratham-Privacy-Policy
 Sri Varalakshmi Vratham Android Application Privacy Policy. 
-PRIVACY POLICY
+PRIVACY POLICYSri-Varalakshmi-Vratham-Features.png
 
 Sri Varalakshmi Vratham Android Application
 
