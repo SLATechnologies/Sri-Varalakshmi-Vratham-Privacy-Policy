@@ -1,9 +1,7 @@
 
 ![alt text](https://github.com/SLATechnologies/Sri-Varalakshmi-Vratham-Privacy-Policy/blob/main/Sri-Varalakshmi-Vratham-Features.png?raw=true)
-# 
 
 # Sri-Varalakshmi-Vratham-Privacy-Policy
-Sr
 
 
 Sri Varalakshmi Vratham Android Application
